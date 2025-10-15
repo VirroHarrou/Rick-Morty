@@ -34,19 +34,19 @@ flutter packages pub run build_runner build
 
 ### Основные зависимости:
 
-cached_network_image: ^3.4.1 - Кэширование изображений
-connectivity_plus: ^6.1.5 - Мониторинг сетевого подключения
-flutter_bloc: ^9.1.1 - Управление состоянием
-flutter_inset_shadow: ^2.0.3 - Стили теней
-graphql_flutter: ^5.2.1 - Работа с GraphQL API
-hive: ^2.2.3 - Локальная база данных
-hive_flutter: ^1.1.0 - Интеграция Hive с Flutter
+- cached_network_image: ^3.4.1 - Кэширование изображений. 
+- connectivity_plus: ^6.1.5 - Мониторинг сетевого подключения. 
+- flutter_bloc: ^9.1.1 - Управление состоянием. 
+- flutter_inset_shadow: ^2.0.3 - Стили теней. 
+- graphql_flutter: ^5.2.1 - Работа с GraphQL API. 
+- hive: ^2.2.3 - Локальная база данных. 
+- hive_flutter: ^1.1.0 - Интеграция Hive с Flutter. 
 
 ### Dev зависимости:
 
-flutter_lints: ^5.0.0 - Статический анализ кода
-build_runner: ^2.4.15 - Генерация кода
-hive_generator: ^2.0.1 - Генерация адаптеров Hive
+- flutter_lints: ^5.0.0 - Статический анализ кода. 
+- build_runner: ^2.4.15 - Генерация кода. 
+- hive_generator: ^2.0.1 - Генерация адаптеров Hive. 
 
 ## Сборка релизной версии
 
